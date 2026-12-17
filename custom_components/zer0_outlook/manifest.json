@@ -1,0 +1,13 @@
+{
+  "domain": "zer0_outlook",
+  "name": "Zer0 Outlook Kalender",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["auth"],
+  "documentation": "https://github.com/zerorngexe/ha-zer0-outlook",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/zerorngexe/ha-zer0-outlook/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

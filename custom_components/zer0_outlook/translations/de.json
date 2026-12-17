@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Microsoft-365-App-Registrierung",
+        "description": "Gib die Daten deiner App-Registrierung ein. Danach öffnet sich die Microsoft-Anmeldung.",
+        "data": {
+          "tenant_id": "Verzeichnis-ID (Tenant)",
+          "client_id": "Anwendungs-ID (Client)",
+          "client_secret": "Geheimer Clientschlüssel (Wert)"
+        },
+        "data_description": {
+          "tenant_id": "Im Entra Admin Center unter App-Registrierungen → deine App → Übersicht.",
+          "client_id": "Ebenfalls auf der Übersichtsseite der App.",
+          "client_secret": "Unter Zertifikate & Geheimnisse – der Wert, nicht die ID."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Erneut bei Microsoft anmelden",
+        "description": "Die Anmeldung ist abgelaufen. Prüfe die Daten (neuer Schlüssel?) und melde dich erneut an.",
+        "data": {
+          "tenant_id": "Verzeichnis-ID (Tenant)",
+          "client_id": "Anwendungs-ID (Client)",
+          "client_secret": "Geheimer Clientschlüssel (Wert)"
+        },
+        "data_description": {
+          "tenant_id": "Im Entra Admin Center unter App-Registrierungen → deine App → Übersicht.",
+          "client_id": "Ebenfalls auf der Übersichtsseite der App.",
+          "client_secret": "Unter Zertifikate & Geheimnisse – der Wert, nicht die ID."
+        }
+      },
+      "pick_implementation": {
+        "title": "Anmeldemethode wählen"
+      }
+    },
+    "abort": {
+      "already_configured": "Dieses Konto ist bereits eingerichtet.",
+      "cannot_connect": "Microsoft Graph ist nicht erreichbar.",
+      "wrong_account": "Du hast dich mit einem anderen Konto angemeldet.",
+      "reauth_successful": "Erneute Anmeldung erfolgreich.",
+      "oauth_error": "Ungültige Antwort von Microsoft.",
+      "oauth_failed": "Token konnte nicht abgerufen werden. Prüfe Schlüssel und Umleitungs-URI.",
+      "oauth_timeout": "Zeitüberschreitung bei der Anmeldung.",
+      "oauth_unauthorized": "Microsoft hat die Anmeldung abgelehnt (Schlüssel falsch oder abgelaufen?).",
+      "authorize_url_timeout": "Zeitüberschreitung beim Erstellen der Anmelde-URL.",
+      "no_url_available": "Keine URL für Home Assistant gefunden. Siehe {docs_url}",
+      "user_rejected_authorize": "Anmeldung abgebrochen.",
+      "missing_configuration": "Die Integration ist nicht konfiguriert.",
+      "oauth_implementation_unavailable": "Anmeldedienst nicht verfügbar."
+    },
+    "create_entry": {
+      "default": "Verbunden. Unter «Konfigurieren» wählst du die Kalender."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kalender",
+        "data": {
+          "calendars": "Kalender, die als Entität erscheinen",
+          "scan_minutes": "Abfrage-Intervall"
+        },
+        "data_description": {
+          "scan_minutes": "Wie oft Termine neu geladen werden (Minuten)."
+        }
+      }
+    }
+  }
+}

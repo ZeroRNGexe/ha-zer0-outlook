@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Microsoft 365 app registration",
+        "description": "Enter your app registration details. The Microsoft sign-in opens next.",
+        "data": {
+          "tenant_id": "Directory (tenant) ID",
+          "client_id": "Application (client) ID",
+          "client_secret": "Client secret (value)"
+        },
+        "data_description": {
+          "tenant_id": "Entra admin center → App registrations → your app → Overview.",
+          "client_id": "Also on the app's overview page.",
+          "client_secret": "Certificates & secrets – the value, not the ID."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to Microsoft again",
+        "description": "The sign-in expired. Check the details (new secret?) and sign in again.",
+        "data": {
+          "tenant_id": "Directory (tenant) ID",
+          "client_id": "Application (client) ID",
+          "client_secret": "Client secret (value)"
+        },
+        "data_description": {
+          "tenant_id": "Entra admin center → App registrations → your app → Overview.",
+          "client_id": "Also on the app's overview page.",
+          "client_secret": "Certificates & secrets – the value, not the ID."
+        }
+      },
+      "pick_implementation": {
+        "title": "Pick authentication method"
+      }
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "cannot_connect": "Cannot reach Microsoft Graph.",
+      "wrong_account": "You signed in with a different account.",
+      "reauth_successful": "Re-authentication successful.",
+      "oauth_error": "Invalid response from Microsoft.",
+      "oauth_failed": "Could not get a token. Check the secret and the redirect URI.",
+      "oauth_timeout": "Timed out during sign-in.",
+      "oauth_unauthorized": "Microsoft refused the sign-in (wrong or expired secret?).",
+      "authorize_url_timeout": "Timed out generating the authorize URL.",
+      "no_url_available": "No URL available for Home Assistant. See {docs_url}",
+      "user_rejected_authorize": "Sign-in was cancelled.",
+      "missing_configuration": "The integration is not configured.",
+      "oauth_implementation_unavailable": "Sign-in service unavailable."
+    },
+    "create_entry": {
+      "default": "Connected. Use Configure to choose calendars."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Calendars",
+        "data": {
+          "calendars": "Calendars to add as entities",
+          "scan_minutes": "Polling interval"
+        },
+        "data_description": {
+          "scan_minutes": "How often events are reloaded (minutes)."
+        }
+      }
+    }
+  }
+}
